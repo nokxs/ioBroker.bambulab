@@ -2,7 +2,7 @@
     "Printers": "Принтеры",
     "Settings": "Настройки",
     "Seconds between data polling": "Секунд между опросом данных",
-    "Only for models that send changes only (A1, P1, P2S, H2D, X2D), all printers of this instance": "Только для моделей, отправляющих лишь изменения (A1, P1, P2S, H2D, X2D), для всех принтеров этого экземпляра",
+    "Only for models that send changes only (A1, P1, P2S, P3C, H2D, X2D), all printers of this instance": "Только для моделей, отправляющих лишь изменения (A1, P1, P2S, P3C, H2D, X2D), для всех принтеров этого экземпляра",
     "Message buffer": "Буфер сообщений",
     "Collect reports for X seconds and process them together, reduces CPU load. 0 = process every report at once": "Собирает отчёты X секунд и обрабатывает их вместе, снижает нагрузку на CPU. 0 = обрабатывать каждый отчёт сразу",
     "Bambu Cloud": "Bambu Cloud",

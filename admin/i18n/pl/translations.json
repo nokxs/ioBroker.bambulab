@@ -2,7 +2,7 @@
     "Printers": "Drukarki",
     "Settings": "Ustawienia",
     "Seconds between data polling": "Sekundy między sondowaniem danych",
-    "Only for models that send changes only (A1, P1, P2S, H2D, X2D), all printers of this instance": "Tylko dla modeli wysyłających wyłącznie zmiany (A1, P1, P2S, H2D, X2D), dla wszystkich drukarek tej instancji",
+    "Only for models that send changes only (A1, P1, P2S, P3C, H2D, X2D), all printers of this instance": "Tylko dla modeli wysyłających wyłącznie zmiany (A1, P1, P2S, P3C, H2D, X2D), dla wszystkich drukarek tej instancji",
     "Message buffer": "Bufor wiadomości",
     "Collect reports for X seconds and process them together, reduces CPU load. 0 = process every report at once": "Zbiera raporty przez X sekund i przetwarza je razem, zmniejsza obciążenie CPU. 0 = przetwarzaj każdy raport od razu",
     "Bambu Cloud": "Bambu Cloud",

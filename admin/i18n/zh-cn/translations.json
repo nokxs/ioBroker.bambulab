@@ -2,7 +2,7 @@
     "Printers": "打印机",
     "Settings": "设置",
     "Seconds between data polling": "数据轮询之间的秒数",
-    "Only for models that send changes only (A1, P1, P2S, H2D, X2D), all printers of this instance": "仅适用于只发送变更的型号（A1、P1、P2S、H2D、X2D），适用于此实例的所有打印机",
+    "Only for models that send changes only (A1, P1, P2S, P3C, H2D, X2D), all printers of this instance": "仅适用于只发送变更的型号（A1、P1、P2S、H2D、X2D），适用于此实例的所有打印机",
     "Message buffer": "消息缓冲区",
     "Collect reports for X seconds and process them together, reduces CPU load. 0 = process every report at once": "收集 X 秒内的报告并一起处理，降低 CPU 负载。0 = 立即处理每条报告",
     "Bambu Cloud": "Bambu 云",

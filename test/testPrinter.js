@@ -136,13 +136,13 @@ describe('Device manager form', () => {
     });
 });
 
-describe('Printer models P2S, X2D, H3C (#258, #275, #322)', () => {
+describe('Printer models P2S, X2D, H3C, P3C (#258, #275, #322)', () => {
     const models = require('../lib/models');
     const convert = require('../lib/converter');
     const { buildLanMqttConnect } = require('../lib/bambu-cloud');
 
     it('offers the new models in the device manager', () => {
-        expect(models.PRINTER_MODELS).to.include.members(['P2S-Series', 'X2D-Series', 'H3C-Series']);
+        expect(models.PRINTER_MODELS).to.include.members(['P2S-Series', 'X2D-Series', 'H3C-Series', 'P3C-Series']);
         // values stored in existing device objects must stay available
         expect(models.PRINTER_MODELS).to.include.members([
             'A1-Series',
@@ -153,8 +153,9 @@ describe('Printer models P2S, X2D, H3C (#258, #275, #322)', () => {
         ]);
     });
 
-    it('polls P2S and X2D like P1 and H2D', () => {
+    it('polls P2S, P3C and X2D like P1 and H2D', () => {
         expect(models.needsPolling('P2S-Series')).to.equal(true);
+        expect(models.needsPolling('P3C-Series')).to.equal(true);
         expect(models.needsPolling('X2D-Series')).to.equal(true);
         expect(models.needsPolling('X1-Series')).to.equal(false);
     });
