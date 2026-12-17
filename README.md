@@ -71,7 +71,7 @@ If you like my work, please consider a personal donation
 	### __WORK IN PROGRESS__
 -->
 ### __WORK IN PROGRESS__
-* (DutchmanNL) New model P3C in the device manager (P3C-Series), treated like other P-series models for polling and lenient state attributes (feedback welcome)
+* (nokxs) New model P3C in the device manager (P3C-Series), treated like other P-series models for polling and lenient state attributes (feedback welcome)
 * (DutchmanNL) Fixed: the cloud lock `info.cloudPrintControlBlocked` was also set in LAN mode and by failed commands of other clients (Bambu Studio, app). It is now only set in cloud mode, released when the firmware flag is gone and checked again on every new cloud connection
 * (DutchmanNL) Fixed: commands were published on the topic with the serial number as entered; a lower-case serial number broke all commands. Subscribe and publish both use the upper-case serial number now
 * (DutchmanNL) Fixed: H2D nozzle temperatures sent as packed value were divided by a wrong factor, they are now decoded like the dual-nozzle states (current low word, target high word)
